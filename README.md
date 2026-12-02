@@ -5,7 +5,7 @@ Software Engineer (2026 Grad) focused on cross-platform mobile and web applicati
 - Currently building: An offline-first mobile app using React Native.
 - Exploring: System Design of communication apps.
 - Ask me about: State management, cross-platform performance, and REST API design.
-- Reach me: [LinkedIn](https://linkedin.com/eatulrajput) | eatulrajput@gmail.com
+- Reach me: [LinkedIn](https://linkedin.com/eatulrajput)
 
 ### Core Stack
 - **Frontend & Mobile:** TypeScript, JavaScript, React Native, React, Redux Toolkit
